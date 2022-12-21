@@ -10,6 +10,8 @@
 
 ## Heading 2
 
+[Best Fluffy Pancakes](https://cafedelites.com/best-fluffy-pancakes/#recipe)
+
 ### Heading 3
 
 Welcome to the technicalwriter wiki!
