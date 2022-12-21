@@ -1,6 +1,6 @@
 # Heading 1
 
-| **Nutrition** | **Sleep** |
+| **Macro** | What it does |
  --- | ---
 | Proteins | Grow muscle, repair body |
 | Fats | Think clearly, clarify skin and hair  |
