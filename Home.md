@@ -14,4 +14,4 @@
 
 ### Heading 3
 
-![image]()
+![image](https://raw.githubusercontent.com/TesWright/technicalwriter/4b230b017a5133345cfb3d826031c125b206c811/Screen%20Shot%202022-10-21%20at%208.43.55%20AM.png)
