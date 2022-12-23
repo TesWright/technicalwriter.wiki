@@ -14,9 +14,9 @@
 ***
 
 
-<div align="right">
+<div align="left">
       <a href="https://www.youtube.com/watch?v=7HXkkanqPKA">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/7HXkkanqPKA/0.jpg" style="width:50%;">
       </a>
 </div>
 
@@ -27,4 +27,5 @@
 # Eye in Black and White
 
 ![image](https://raw.githubusercontent.com/TesWright/technicalwriter/4b230b017a5133345cfb3d826031c125b206c811/Screen%20Shot%202022-10-21%20at%208.43.55%20AM.png)
+
 
