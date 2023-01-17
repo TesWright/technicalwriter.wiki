@@ -2,9 +2,21 @@
 
 Garage Band is preloaded, free software on your Mac device that operates like a fully functional music studio. It has an extensive collection of touch instruments, sounds effects, loops, and drums. You can record your own voice or instrument, mix and arrange your songs, and publish your musical projects. You can also learn how to play the piano or guitar with GarageBand's impressive library of video tutorials.
 
-# Record your voice on GarageBand for beginners
+# Table of Contents
+1. [Equipment you'll need](Equipment-you'll-need)
+2. [Setting up your workspace](Setting-up-your-workspace)
+3. [Check your microphone settings](Check-your-microphone-settings) 
+4. [Begin your voice recording](Begin-your-voice-recording) 
 
-## Before you start, you'll need the following: 
+    * [Step 1](Step-1) Launch GarageBand & download the sound library
+    * [Step 2](Step-2) Open a new voice project
+    * [Step 3](Step-3) Set up your audio
+    * [Step 4](Step-4) Consider effects
+    * [Step 5](Step-5) Start Recording
+
+##  Equipment you'll need
+
+Before you start, you'll need the following: 
 
 1. A Mac computer, IPad, or IPhone.  
 2. An **external USB microphone**, like this Blue Yeti from Logitech. You can use the built-in microphone on your computer, but an external microphone will give a superior recording.
@@ -12,7 +24,7 @@ Garage Band is preloaded, free software on your Mac device that operates like a 
 4. **A simple pop filter**, like this one from .... Pop filters eliminate distortion caused by air hitting the microphone when you record. It's possible to record without a pop filter, but the sound quality will be noticeably better if you use one. You can also purchase a USB mic and pop filter combo, like this one from https://www.amazon.com/Blue-Microphone-Blackout-Filter-Bundle/dp/B07SZ932T9/ref=asc_df_B07SZ932T9/?tag=&linkCode=df0&hvadid=366315397608&hvpos=&hvnetw=g&hvrand=14452478665588964250&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1021907&hvtargid=pla-812123621488&ref=&adgrpid=74356900537&th=1.
 5. **A good pair of headphones** to help make sure you have consistent sound quality.
 
-## Set up your workspace
+## Setting up your workspace
 
 You can sit or stand during your recording. Standing will result in a more expressive, powerful voice and more freedom to use hand gestures. If your recording is longer or you are more comfortable sitting, sit closer to the edge of your chair and use good posture. 
 
@@ -30,7 +42,7 @@ On the back of the Blue Yeti microphone, you will find the gain and mode dials. 
 
 The mode dial is just below the gain dial. The mode dial determines where the microphone picks up sound. For most recordings, you'll use the cartoid setting, which creates a sound shadow in the back and sides of the mic. Set the mode dial to the cartoid pattern (sideways heart shape) and speak into the front of the mic.
 
-# Begin your Voice Recording
+# Begin your voice recording
 
 ## Step 1
 Launch GarageBand & download the sound library
@@ -59,14 +71,14 @@ Speak or sing into your microphone at the volume you plan to record. If your set
 
 You can make further adjustments to the volume of your track in the Track pane. Move the Record Level slider to the right or left to adjust the input volume. 
 
-## Step 5
+## Step 4
 Consider effects
 
 Open your sound library by clicking on the open filing drawer icon at the top left of your screen. The sound library contains three collections: Voice, Acoustic Guitar, and Electric Guitar and Bass. The Effects collection is available as a separate download. 
 
 Select the Voice collection, then choose one of the preset controls. 
 
-## Step 4
+## Step 5
 Start recording
 
 As you record, maintain a good posture and stay 6 to 12 inches from your microphone. If you are seated, avoid bumping your desk, as the microphone can pick up unwanted noise.
