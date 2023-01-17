@@ -3,8 +3,8 @@
 Garage Band is preloaded, free software on your Mac device that operates like a fully functional music studio. It has an extensive collection of touch instruments, sounds effects, loops, and drums. You can record your own voice or instrument, mix and arrange your songs, and publish your musical projects. You can also learn how to play the piano or guitar with GarageBand's impressive library of video tutorials.
 
 # Table of Contents
-1. [Equipment you'll need](Equipment-you'll-need)
-2. [Setting up your workspace](Setting-up-your-workspace)
+1. [Equipment you'll need](##Equipment-you'll-need)
+2. [Setting up your workspace](##Setting-up-your-workspace)
 3. [Check your microphone settings](Check-your-microphone-settings) 
 4. [Begin your voice recording](Begin-your-voice-recording) 
 
